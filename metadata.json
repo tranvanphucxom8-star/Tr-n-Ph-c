@@ -1,0 +1,6 @@
+{
+  "name": "App Dự Toán Trần Phúc",
+  "description": "Ứng dụng tính toán dự toán chi phí xây dựng nhà trọn gói theo diện tích m2 và các loại vật tư.",
+  "requestFramePermissions": []
+}
+pip install streamlit google-generativeai
